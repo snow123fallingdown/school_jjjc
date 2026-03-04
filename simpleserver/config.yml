@@ -1,0 +1,28 @@
+
+SECRET_KEY: "django-insecure-i-=1pNvAC8MyimxcX2B20ykyCYDiixnPyNdylmxmkxGiSatwW1hg"
+
+BOOTSTRAP_TOKEN:
+
+
+DB_ENGINE: mysql
+DB_HOST: 42.193.118.146
+DB_PORT: 53300
+DB_USER: root
+DB_PASSWORD: "wangtan@123"
+DB_NAME:  school_jjjc_wt
+DB_POOL_OPTIONS_POOL_SIZE: 10
+DB_POOL_OPTIONS_MAX_OVERFLOW: 10
+
+
+HTTP_BIND_HOST: 0.0.0.0
+HTTP_LISTEN_PORT: 8080
+WS_LISTEN_PORT: 8070
+
+
+LOG_DIR: "log/"
+LOG_PATH : "log/zzswork.log"
+ERROR_LOG_PATH : "log/zzswork_error.log"
+REQUESTS_URL : "https://stuone.zzswork.top/v1/chat/completions"
+OCR_URL : "http://192.168.50.20:61234/graph_parse/"
+CHAT_TOKEN: "Bearer sk-RZ10R5a1zp0SV1usFc22AeDb159d489384511e55Ef6dB629"
+OCR_URL: "http://192.168.50.20:61234/graph_parse/"
