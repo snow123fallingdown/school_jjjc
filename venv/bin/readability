@@ -1,0 +1,3 @@
+#!/Users/wangtan/workcode/school_jjjc/school_jjjc/venv/bin/python3.12
+import readability
+readability.main()
