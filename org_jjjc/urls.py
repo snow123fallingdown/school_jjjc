@@ -27,6 +27,7 @@ urlpatterns = [
     # path("api/introduction_text/", IntroductionTextAPIView.as_view(), name="introduction-text"),
     path('month_pie/', MonthPieChartView.as_view(), name='month-pie'),
     path('classification/', ClassificationChartView.as_view(), name='classification'),
+    path('chat/', ChatAPIView.as_view(), name='chat'),
     
 ]
 router = DefaultRouter()
