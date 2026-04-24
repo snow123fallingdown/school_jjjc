@@ -1,8 +1,4 @@
-# 项目名/__init__.py
-import pymysql
 
-# 将 pymysql 伪装成 MySQLdb
-pymysql.install_as_MySQLdb()
 
 # 伪装 mysqlclient 版本号，兼容 Django 5.x
 import MySQLdb
